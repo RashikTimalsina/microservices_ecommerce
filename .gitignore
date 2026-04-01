@@ -1,0 +1,17 @@
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven
+target/
+*.class
+
+# Logs
+*.log
