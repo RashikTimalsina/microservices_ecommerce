@@ -33,5 +33,5 @@ build/
 .vscode/
 
 
-### application properites ###
-src/main/resources/application.properties
+### application.yaml ###
+src/main/resources/application.yaml
